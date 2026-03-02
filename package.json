@@ -1,0 +1,17 @@
+{
+  "name": "mc-scraper-image-library",
+  "version": "1.0.0",
+  "description": "Scrape image metadata from a web portal and generate a sorted CSV for InDesign data merge",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "combine": "node combine.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "csv-parse": "^5.5.6",
+    "csv-stringify": "^6.4.6",
+    "dotenv": "^16.4.5",
+    "puppeteer": "^22.8.0"
+  }
+}
